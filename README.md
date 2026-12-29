@@ -84,5 +84,5 @@ This is an educational computer-vision segmentation project, not a clinical diag
 
 **Praveen Kumar**
 
-- GitHub: https://github.com/InfinitePraveen
-- LinkedIn: https://www.linkedin.com/in/infinitepraveen/
+- GitHub: [InfinitePraveen](https://github.com/InfinitePraveen)
+- LinkedIn: [infinitepraveen](https://www.linkedin.com/in/infinitepraveen/)
